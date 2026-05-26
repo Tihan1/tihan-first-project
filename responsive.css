@@ -1,0 +1,200 @@
+@media screen and (max-width: 1092px){
+    #footer-section .footer-top {
+            
+            grid-template-columns: 1fr 1fr;
+            
+        }
+}
+
+
+@media screen and (max-width: 420px){
+
+    .contanier{
+        width: 95%;
+    }
+
+    /* Navbar */
+
+    #navsection .navber{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #navsection .navber ul{
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    #navsection .navber button{
+        padding: 10px 20px;
+    }
+
+    /* Hero Section */
+
+    #hero-section{
+        height: auto;
+        padding: 40px 0;
+    }
+
+    #hero-section .hero-div{
+        flex-direction: column;
+    }
+
+    #hero-section .hero-left,
+    #hero-section .hero-right{
+        width: 100%;
+    }
+
+    #hero-section .hero-left h1{
+        font-size: 38px;
+        width: 100%;
+        line-height: 45px;
+        margin-bottom: 10px;
+    }
+
+    #hero-section .hero-left p{
+        width: 100%;
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+     #hero-section .hero-left a{
+    padding: 10px 30px;
+    }
+
+    #hero-section .hero-right img{
+        margin-top: 30px;
+    }
+
+    /* Logo */
+
+    #logu .icons{
+        grid-template-columns: repeat(2,1fr);
+        gap: 20px;
+        align-items: center;
+    }
+
+    #logu .icons img{
+        width: 100%;
+    }
+
+    /* Countries */
+
+    #countris h2{
+        margin-left: 20px ;
+        text-align: center;
+        font-size: 32px;
+    }
+
+    #countris .cts{
+        flex-direction: column;
+        margin-left: 0;
+        align-items: center;
+    }
+
+    #countris .cts .ct{
+        width: 100%;
+    }
+    #countris .cts img{
+        width: 100%;
+    }
+
+    /* Video */
+
+    #video-frame .video img{
+        width: 100%;
+    }
+
+    /* Team */
+
+    .team-mam{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .team-mam img{
+        width: 100%;
+        max-width: 200px;
+    }
+
+    /* Visa */
+
+    #visa .visa-title{
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    #visa .visa-title h3{
+        width: 100%;
+        font-size: 28px;
+    }
+
+    #visa .visa-title p{
+        width: 100%;
+    }
+
+    #visa .visa-names{
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    #visa .visa-box{
+        width: 100%;
+        padding: 20px;
+    }
+
+    #visa .visa-names p{
+        width: 100%;
+        font-size: 13px;
+    }
+
+    #visa .visa-names h4{
+        font-size: 22px;
+    }
+
+    /* Blog */
+
+    #group-section{
+        width: 100%;
+    }
+
+    #group-section h3{
+        margin-left: 0;
+        font-size: 28px;
+    }
+
+    #group-section .group-from{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #group-section .group-from .group-box img{
+        width: 100%;
+    }
+
+    /* Footer */
+
+    #footer-section .footer-main{
+        margin-left: 0;
+    }
+
+    #footer-section .footer-top{
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    #footer-section .footer-bottom{
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    #footer-section .footer-bottom .footer-right{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
